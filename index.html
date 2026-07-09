@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UI Review Project</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="background-heart"></div>
+
+<div class="container">
+
+<!-- ========================================== -->
+<!-- PAGE 1 -->
+<!-- ========================================== -->
+
+<section class="page active" id="page1">
+
+<video
+class="gif-video"
+autoplay
+muted
+loop
+playsinline>
+
+<source
+src="assets/intro.mp4"
+type="video/mp4">
+
+</video>
+
+<h1>
+
+sssttt... 🤫
+
+</h1>
+
+<p>
+
+eh bentar bentar... 👀
+
+<br><br>
+
+<br><br>
+
+aku iseng bikinin sesuatu hehe
+
+</p>
+
+<button onclick="nextPage(2)">
+
+klikk iniii
+
+</button>
+
+</section>
+
+
+
+
+
+<!-- ========================================== -->
+<!-- PAGE 2 -->
+<!-- ========================================== -->
+
+<section class="page" id="page2">
+
+<video
+class="gif-video"
+autoplay
+muted
+loop
+playsinline>
+
+<source
+src="assets/happy.mp4"
+type="video/mp4">
+
+</video>
+
+<h1>
+
+Happy Birthday Tasya!! 
+
+</h1>
+
+<p id="typing">
+
+</p>
+
+<button onclick="nextPage(3)">
+
+Masih ada ➜
+
+</button>
+
+</section>
+
+<!-- ========================================== -->
+<!-- PAGE 3 -->
+<!-- ========================================== -->
+
+<section class="page" id="page3">
+
+    <video class="gif-video" autoplay muted loop playsinline>
+        <source src="assets/pesan.mp4" type="video/mp4">
+    </video>
+
+    <h1>💌 Sedikit Cerita</h1>
+
+    <p>
+
+        sebenernya...
+
+        <br><br>
+
+        aku dari kemarin tu dah tau kalo kau tu bahas ultah 😭
+
+        <br><br>
+
+        trus bingung nih enaknya gimana yah ngucapinnya, kalo hbd doang kan gaseru yakannn
+
+        <br><br>
+
+        akhirnya kepikiran...
+
+        <br>
+
+        "yaudah deh bikin web aja ahh"
+
+        <br><br>
+
+        walaupun pemula sih hehe,
+
+        yang penting jadii 😭😭
+
+    </p>
+
+    <button onclick="nextPage(4)">
+
+        Lanjut 🌷
+
+    </button>
+
+</section>
+
+
+
+
+<!-- ========================================== -->
+<!-- PAGE 4 -->
+<!-- ========================================== -->
+
+<section class="page" id="page4">
+
+    <video class="gif-video" autoplay muted loop playsinline>
+        <source src="assets/doa.mp4" type="video/mp4">
+    </video>
+
+    <h1>🌸 anuu ini pesan atau doa gatau deh</h1>
+
+    <p>
+
+        yang jelas semoga tetap sehat.
+
+        <br><br>
+
+        Semoga lancar yang ingin kau capai.
+
+        <br><br>
+
+        Semoga bahagia.
+
+        <br><br>
+
+        Semoga selalu bertemu orang baik (kayak gweh 😝😝).
+
+        <br><br>
+
+        Trus apalagi yaa gatau lah bingung intinya gitu...
+
+        <br><br>
+
+        hehee 😌
+
+    </p>
+
+    <button onclick="celebrate()">
+
+        Terakhirr Nih 🎉
+
+    </button>
+
+</section>
+
+
+
+
+<!-- ========================================== -->
+<!-- PAGE 5 -->
+<!-- ========================================== -->
+
+<section class="page" id="page5">
+
+    <video class="gif-video" autoplay muted loop playsinline>
+        <source src="assets/end.mp4" type="video/mp4">
+    </video>
+
+    <h1>🥳 Yeyy!!</h1>
+
+    <p>
+
+        Udah segitu ajaa wkwkwk.
+
+        <br><br>
+
+        Makasihh yaa
+
+        udah mau buka sampe sinii.
+
+        <br><br>
+
+        Semoga ulang tahun kali ini
+        jadi awal dari banyak hal baikk.
+
+        <br><br>
+
+        Happy Birthday sekali lagi,
+
+        <br>
+
+        <b>Tasya!! 🎂</b>
+
+    </p>
+
+    <small>
+
+    made for you
+
+    </small>
+
+    <br>
+
+    <button onclick="nextPage(6)">
+
+    Terakhir Bangettt 😭
+
+    </button>
+
+</section>
+
+<section class="page" id="page6">
+
+    <div class="balloons">
+
+    <span class="balloon b1"></span>
+    <span class="balloon b2"></span>
+    <span class="balloon b3"></span>
+    <span class="balloon b4"></span>
+    <span class="balloon b5"></span>
+    <span class="balloon b6"></span>
+    <span class="balloon b7"></span>
+    <span class="balloon b8"></span>
+
+    </div>
+
+    <h1>
+
+        iniii terakhirr hehe maaci udah sampe sini ye
+
+    </h1>
+
+    <p>
+
+      i hope you like this little web 🤍
+
+        <br><br>
+
+        Kalau ada yang kurang...
+
+        anuu anggap aja itu fiturnya masih rahasia 😤
+
+        <br><br>
+
+        infokan rating buat web ini (pastinya 5 dong 😎) ⭐
+
+    </p>
+
+    <div class="rating">
+
+        ⭐ ⭐ ⭐ ⭐ ⭐
+
+    </div>
+
+    <br>
+
+    <p>
+
+        anuu...
+
+        <br>
+
+        langsung dm pembuat nya 😎😌
+
+    </p>
+
+    <div class="arrow">
+
+        ⬇️⬇️⬇️
+
+    </div>
+
+    <a
+
+    href="https://wa.me/6289522970306"
+
+    target="_blank">
+
+        <button>
+
+            DM orang ini ✨
+
+        </button>
+
+    </a>
+
+    <small>
+
+        (klik tombol di atas yaa 😌)
+
+    </small>
+
+</section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
